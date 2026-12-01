@@ -67,5 +67,14 @@ public class Barco {
 
     // region Metodos
 
+    public boolean estaEn(int fila, int columna){
+        if (esVertical) {
+
+        }
+        //   linea+
+        //
+        return false;
+    }
+
     // endregion
 }
