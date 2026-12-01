@@ -3,6 +3,7 @@ package org.example;
 import org.example.utils.Util;
 
 import java.util.Random;
+import java.util.Scanner;
 
 public class Barco {
 
@@ -68,12 +69,42 @@ public class Barco {
     // region Metodos
 
     public boolean estaEn(int fila, int columna){
-        if (esVertical) {
+//        Scanner scanner = new Scanner(System.in);
 
+        if (esVertical) {
+            for (int i = 0; i < longitud; i++) {
+//                System.out.print("Dame la coordenada x: ");
+//                int filUsuario = scanner.nextInt();
+//                System.out.println();
+//
+//                System.out.print("Dame la coordenada y: ");
+//                int colUsuario = scanner.nextInt();
+//                System.out.println();
+//
+//                if (fila == filUsuario && columna == colUsuario){
+//                   return true;
+//                }
+
+                columna++;
+            }
+
+        } else {
+            for (int i = 0; i < longitud; i++) {
+//                System.out.print("Dame la coordenada x: ");
+//                int filUsuario = scanner.nextInt();
+//                System.out.println();
+//
+//                System.out.print("Dame la coordenada y: ");
+//                int colUsuario = scanner.nextInt();
+//                System.out.println();
+//
+//                if (fila == filUsuario && columna == colUsuario){
+//                    return true;
+//                }
+                fila++;
+            }
         }
-        //   linea+
-        //
-        return false;
+            return false;
     }
 
     // endregion
